@@ -1,0 +1,5 @@
+# Real credentials: never commit
+ESP32_IoT_Node_M4_v1.3/ESP32_IoT_Node_M4/secrets.h
+*.pem
+*.key
+*-certificate.pem.crt
